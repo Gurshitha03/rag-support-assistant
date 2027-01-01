@@ -1,0 +1,9 @@
+Getting Started as a Seller
+
+Creating a seller account takes about 10 minutes. First, choose between a personal seller profile and a business profile. Enter your business name, the category of products you sell, and your support email address. Next, link a bank account so that you can withdraw your earnings. SamplePay confirms the bank account by sending two small test deposits, which you enter on the confirmation page within 5 business days.
+
+Before you can receive large payments you must complete identity verification. Until verification is finished, there are limits on how much money you can receive each month. New sellers also have a protection period: funds from your first sales are held for up to 21 days after the sale, or until the buyer confirms delivery, whichever comes first. After you build a track record of successful sales, the hold period is shortened.
+
+Once your account is active, you can accept payments in three ways. You can add a payment button to your website, share a payment link with customers by message or email, or send an invoice. Payment links do not need any programming and can be created from the dashboard in under a minute.
+
+Sellers are expected to ship items within the time stated in their listing and to provide tracking information. Sellers who ship late or without tracking may see more disputes and chargebacks.

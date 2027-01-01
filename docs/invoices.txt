@@ -1,0 +1,11 @@
+Creating and Managing Invoices
+
+Sellers can send invoices to customers directly from the dashboard. To create an invoice, add the customer email address, list each item with its price and quantity, and choose a due date. You can also add a note, a purchase order number, and your logo. Each invoice receives a unique invoice number automatically, and you can change the numbering format in the settings.
+
+When you send an invoice, the customer receives an email with a secure button to pay. They can pay with a SamplePay balance, a card, or a bank account, and they do not need a SamplePay account to do so.
+
+SamplePay sends automatic reminders to customers. The first reminder goes out 3 days before the due date and a second reminder is sent on the due date. If the invoice is still unpaid, a final reminder is sent 7 days after the due date. You can turn off automatic reminders for any invoice.
+
+Invoices can allow partial payments. When this option is enabled, the customer can pay any amount up to the total, and the invoice stays open until the full amount is paid. You can cancel an unpaid invoice at any time. A paid invoice cannot be cancelled, but you can issue a refund from the transaction page.
+
+The standard seller fee applies to every invoice payment that you receive.

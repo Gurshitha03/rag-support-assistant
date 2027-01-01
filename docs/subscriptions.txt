@@ -1,0 +1,9 @@
+Subscriptions and Recurring Payments
+
+A subscription lets a merchant charge your SamplePay account automatically on a schedule, such as monthly or yearly. When you approve a subscription, you agree to the amount, the billing interval, and the funding source. The merchant must send you a reminder email at least 3 days before the first charge of a new billing cycle if the price has changed.
+
+You can manage every active subscription from Settings, then Payments, then Automatic payments. From there you can pause a subscription, switch the funding source, or cancel it. A cancellation takes effect at the end of the current billing period, so you keep access until the date you already paid for. To avoid being charged for the next cycle, cancel at least 24 hours before the renewal date.
+
+If a recurring charge fails, SamplePay retries it up to 3 times over 7 days. Each retry may use a backup funding source if you have added one. If all retries fail, the subscription is suspended and the merchant is notified. You can resume it by updating your payment method and approving the charge again.
+
+Cancelling a subscription does not refund payments that were already collected. To request a refund for a past charge, contact the merchant first and then use the refund process on the transaction page.

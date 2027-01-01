@@ -1,0 +1,9 @@
+Closing Your Account
+
+You can close your SamplePay account yourself from Settings, then Account, then Close account. Before an account can be closed, a few conditions must be met. The balance in every currency must be zero, so withdraw or spend your money first. There must be no open disputes, claims, or chargebacks, and no unpaid invoices that were sent from the account. Active subscriptions should be cancelled, because they cannot continue after the account is closed.
+
+If any of these conditions is not met, the closing page shows what needs to be fixed. Pending payments must finish processing before you can close the account, which can take up to 5 business days.
+
+After you close the account, you cannot log in or receive payments. For 30 days you can still reopen the account by contacting support and confirming your identity. After 30 days, the account is permanently closed and a new account must be created. A new account does not carry over your old history, ratings, or saved payment methods.
+
+Legal rules require us to keep records of transactions for 7 years after an account is closed. This data is stored securely and used only for compliance, tax, and dispute purposes. Other personal data that we do not need to keep is deleted after the closing process is finished.

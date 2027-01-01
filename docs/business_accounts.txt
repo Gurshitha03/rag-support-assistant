@@ -1,0 +1,11 @@
+Business Accounts and Team Access
+
+A business account lets you accept payments under your company name and share access with your team. Business accounts show your business name on receipts and invoices, and they can be used by registered companies as well as by sole traders who operate under a trading name.
+
+You can add up to 10 team members to a business account. Each person gets their own login, so you never need to share a password. When you invite someone, you choose a role. An Admin can change settings, manage users, and withdraw money. An Accountant can view transactions and download statements but cannot move money. A Support agent can view orders and issue refunds up to a limit that the Admin sets, but cannot see the bank details.
+
+To change the registered business name, submit a request with supporting documents such as a registration certificate. The review usually takes 3 to 5 business days. Changing the name does not affect past transactions.
+
+You can convert a personal account into a business account from the settings page. Your transaction history stays with the account, but you must complete business verification, which includes company registration details and the identity of the owner. If you hold both types of account, each one needs its own email address.
+
+Removing a team member immediately signs them out of all devices.

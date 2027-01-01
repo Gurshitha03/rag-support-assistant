@@ -1,0 +1,170 @@
+[
+  {
+    "question": "How long does a refund to a credit card take?",
+    "source": "docs/refunds.txt"
+  },
+  {
+    "question": "How many days do I have to ask for a refund?",
+    "source": "docs/refunds.txt"
+  },
+  {
+    "question": "Why did my payment get declined?",
+    "source": "docs/failed_payments.txt"
+  },
+  {
+    "question": "Money was taken from my account but the payment failed, what now?",
+    "source": "docs/failed_payments.txt"
+  },
+  {
+    "question": "How do I turn on two-step verification?",
+    "source": "docs/account_security.txt"
+  },
+  {
+    "question": "Someone made a transaction I do not recognize, what should I do?",
+    "source": "docs/account_security.txt"
+  },
+  {
+    "question": "How many days does a seller have to respond to a chargeback?",
+    "source": "docs/chargebacks.txt"
+  },
+  {
+    "question": "What evidence helps win a chargeback?",
+    "source": "docs/chargebacks.txt"
+  },
+  {
+    "question": "What is the currency conversion fee?",
+    "source": "docs/international_transfers.txt"
+  },
+  {
+    "question": "What is the transfer limit without identity verification?",
+    "source": "docs/international_transfers.txt"
+  },
+  {
+    "question": "What percentage fee is charged on a domestic sale?",
+    "source": "docs/fees.txt"
+  },
+  {
+    "question": "How much does an instant withdrawal cost?",
+    "source": "docs/fees.txt"
+  },
+  {
+    "question": "How can I stop a subscription from renewing?",
+    "source": "docs/subscriptions.txt"
+  },
+  {
+    "question": "What happens if a recurring charge keeps failing?",
+    "source": "docs/subscriptions.txt"
+  },
+  {
+    "question": "How long are my first sales held when I just started selling?",
+    "source": "docs/seller_onboarding.txt"
+  },
+  {
+    "question": "Do customers need to code anything to take payments with a link?",
+    "source": "docs/seller_onboarding.txt"
+  },
+  {
+    "question": "At what time are automatic payouts sent each day?",
+    "source": "docs/payouts.txt"
+  },
+  {
+    "question": "My payout to the bank failed. Where does the money go?",
+    "source": "docs/payouts.txt"
+  },
+  {
+    "question": "Which documents can I use to prove who I am?",
+    "source": "docs/identity_verification.txt"
+  },
+  {
+    "question": "How recent must my proof of address be?",
+    "source": "docs/identity_verification.txt"
+  },
+  {
+    "question": "Can I shop online without revealing my real card number?",
+    "source": "docs/card_security.txt"
+  },
+  {
+    "question": "How long does a replacement card take to arrive?",
+    "source": "docs/card_security.txt"
+  },
+  {
+    "question": "What is the maximum amount I can pay by scanning a QR code?",
+    "source": "docs/mobile_app.txt"
+  },
+  {
+    "question": "Does the app work without internet?",
+    "source": "docs/mobile_app.txt"
+  },
+  {
+    "question": "When does the first invoice reminder go out?",
+    "source": "docs/invoices.txt"
+  },
+  {
+    "question": "Can a customer pay only part of an invoice?",
+    "source": "docs/invoices.txt"
+  },
+  {
+    "question": "How many people can I add to a business account?",
+    "source": "docs/business_accounts.txt"
+  },
+  {
+    "question": "Which role can see orders but not bank details?",
+    "source": "docs/business_accounts.txt"
+  },
+  {
+    "question": "How much can I get back if an item never arrives?",
+    "source": "docs/buyer_protection.txt"
+  },
+  {
+    "question": "What types of purchases are not covered by buyer protection?",
+    "source": "docs/buyer_protection.txt"
+  },
+  {
+    "question": "How many currencies can my account hold at once?",
+    "source": "docs/currency_balances.txt"
+  },
+  {
+    "question": "For how long is the conversion rate guaranteed?",
+    "source": "docs/currency_balances.txt"
+  },
+  {
+    "question": "What is the monthly receive limit before I verify?",
+    "source": "docs/account_limits.txt"
+  },
+  {
+    "question": "How do I ask for a higher sending limit?",
+    "source": "docs/account_limits.txt"
+  },
+  {
+    "question": "What must be true before I can shut down my account?",
+    "source": "docs/closing_account.txt"
+  },
+  {
+    "question": "Can I come back after closing my account?",
+    "source": "docs/closing_account.txt"
+  },
+  {
+    "question": "When are yearly tax summaries available?",
+    "source": "docs/tax_forms.txt"
+  },
+  {
+    "question": "Above what amount am I asked for tax details?",
+    "source": "docs/tax_forms.txt"
+  },
+  {
+    "question": "Can I turn off alerts about a login from a new device?",
+    "source": "docs/notifications.txt"
+  },
+  {
+    "question": "Can I pause push notifications at night?",
+    "source": "docs/notifications.txt"
+  },
+  {
+    "question": "Why was my ID photo rejected?",
+    "source": "docs/identity_verification.txt"
+  },
+  {
+    "question": "Is there a fee to withdraw earnings to a bank account?",
+    "source": "docs/fees.txt"
+  }
+]

@@ -1,0 +1,11 @@
+Account Limits Explained
+
+Every SamplePay account has limits on how much money can be sent, received, and withdrawn. The limits protect customers and help prevent fraud. The exact numbers depend on your country, your account type, and whether your identity is verified.
+
+For an unverified personal account, the receiving limit is 1000 dollars in total each month, and the sending limit is 500 dollars per transaction. If you reach a limit, new incoming payments are placed on hold until you verify your identity or the new month begins. Withdrawals to a bank account are not possible while an account is limited by verification.
+
+After your identity is verified, the monthly receiving limit is removed for most accounts and the sending limit rises to 10000 dollars per transaction. Business accounts can request even higher limits by sending information about their expected sales volume.
+
+You can see your current limits at any time in the Limits section of the Settings page. If you need to send or receive more than your limit allows, use the Request higher limit button and provide a reason. Requests are normally reviewed within 24 hours, and the decision is emailed to you.
+
+A limit can also be placed on an account that shows unusual activity. In that case, the email you receive lists the steps to restore full access, such as confirming recent transactions or providing extra documents.

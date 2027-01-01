@@ -1,0 +1,11 @@
+Tax Documents and Annual Statements
+
+SamplePay makes it easier to report your income by providing annual tax documents. Sellers who receive payments for goods and services above a yearly threshold of 600 dollars are asked to provide tax information, such as a legal name, tax identification number, and address. You can submit this in the Tax section of your account settings.
+
+If your account reaches the threshold and tax information is missing, SamplePay may withhold part of your payouts until the details are provided. Once the information is accepted, the withheld funds are released in the next payout.
+
+Annual summaries are published by January 31 for the previous calendar year. A summary lists your total received payments, refunds, and fees. If you are required to receive an official form, it is made available for download in the Statements section, and you also receive an email when it is ready. Paper copies are sent only if you request one.
+
+You can also download monthly and custom date-range statements at any time as PDF or CSV files. CSV files are useful for importing data into accounting software.
+
+SamplePay does not provide tax advice, and the information in your statements is not a substitute for talking to a qualified tax professional. Rules vary by country, so check with your local tax authority about what you must report.

@@ -1,0 +1,11 @@
+Holding and Converting Multiple Currencies
+
+SamplePay accounts can hold balances in up to 12 different currencies at the same time. This is useful if you sell internationally or often pay in foreign currencies, because you avoid converting every payment immediately and can wait for a better exchange rate.
+
+When you receive a payment in a currency that you do not yet hold, SamplePay asks whether you want to accept the payment in that currency or convert it to your main currency. You can choose to always accept, always convert, or be asked each time. These settings are found under Settings, then Currency preferences.
+
+You can convert between your balances at any time. Conversions use the live exchange rate plus a conversion fee of 2.5 percent. The final rate is shown before you confirm and it is locked for 30 seconds. If you do not confirm within that time, a new rate is displayed.
+
+Withdrawing money in a currency that your bank does not use will trigger an automatic conversion, with the same fee. To avoid this, keep a balance in the currency of your bank account and withdraw from it directly.
+
+Balances in some currencies may be unavailable in certain countries because of local regulations. You can see the full list of supported currencies for your country in the help center. Holding a balance in a currency does not earn interest.

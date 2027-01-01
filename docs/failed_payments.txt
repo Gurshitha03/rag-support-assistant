@@ -1,0 +1,7 @@
+Failed and Declined Payments
+
+A payment can fail for several reasons. The most common causes are insufficient funds, an expired card, an incorrect billing address, or a temporary hold placed by the bank. If a payment fails, SamplePay shows an error code on the checkout page and sends an email explaining the reason.
+
+To fix a failed payment, first check that the card details and billing address match your bank records. Then try another funding source, such as a different card or your SamplePay balance. If the problem continues, contact your bank because they may have blocked the transaction.
+
+If money was taken from your account but the payment shows as failed, the amount is usually a temporary authorization hold. The hold is released automatically within 3 to 7 business days and no action is needed.

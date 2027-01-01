@@ -1,0 +1,7 @@
+Chargebacks and Disputes
+
+A chargeback happens when a buyer asks their card issuer to reverse a payment. Unlike a normal refund, the card issuer makes the final decision. When a chargeback is opened, the disputed amount and a chargeback fee are temporarily held from the seller's balance.
+
+Sellers have 10 days to respond with evidence. Useful evidence includes shipping tracking numbers, delivery confirmation, order receipts, and messages with the buyer. After the evidence is submitted, the card issuer reviews the case, which usually takes 30 to 75 days.
+
+If the seller wins the chargeback, the held funds are released. If the seller loses, the disputed amount is permanently deducted. Sellers can reduce chargebacks by using clear product descriptions, shipping with tracking, and responding to buyer messages quickly.

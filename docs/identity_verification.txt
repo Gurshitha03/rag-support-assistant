@@ -1,0 +1,11 @@
+Identity Verification
+
+SamplePay verifies the identity of account holders to prevent fraud and to follow financial regulations. Verification removes the low limits on sending and receiving money and is required before you can withdraw large amounts.
+
+To verify your identity, you upload one photo ID and a selfie. Accepted documents are a passport, a driving licence, or a national identity card. The document must be valid, not expired, and all four corners must be visible in the photo. Photos taken in poor light, with glare, or with part of the text covered are the most common reason for a rejected verification.
+
+If your address on the account must be confirmed, you can also upload proof of address. Accepted proofs include a utility bill, a bank statement, or a rental agreement that shows your full name and address and is dated within the last 90 days. Mobile phone screenshots of a bill are accepted only if the full document is visible.
+
+Most verifications are completed within 1 to 2 business days. You will receive an email once the review is finished. If your verification is rejected, the email explains the reason and you can submit new documents immediately. After 3 rejected attempts, the account is sent to manual review, which can take up to 5 business days.
+
+Your documents are encrypted and used only for verification and legal compliance.

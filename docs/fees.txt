@@ -1,0 +1,7 @@
+Fees for Sellers
+
+SamplePay charges a standard fee of 2.9 percent plus 0.30 dollars for each domestic sale received. For international sales, an additional 1.5 percent cross-border fee applies. There is no monthly fee to keep a seller account open.
+
+Sellers can withdraw funds to a linked bank account for free. Instant withdrawals to a debit card are available for a fee of 1 percent of the amount, with a minimum of 0.25 dollars and a maximum of 10 dollars.
+
+If a sale is refunded after more than 24 hours, the original processing fee is not returned. Chargebacks add a separate fee of 15 dollars per dispute, which is charged even if the seller later wins the case.

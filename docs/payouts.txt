@@ -1,0 +1,9 @@
+Payouts and Withdrawals Schedule
+
+Money you earn from sales is first added to your SamplePay balance. You can then move it to your bank account through a payout. By default, SamplePay sends an automatic payout every business day at 5 PM in your account time zone, as long as your available balance is at least 1 dollar. Sellers can switch to a weekly schedule, which sends one payout each Friday, or to a manual schedule where nothing is sent until you request it.
+
+Funds that are on hold are not included in a payout. Holds usually apply to new sellers, to sales that are under review, and to amounts affected by an open dispute. You can see the release date of each held payment in the Balance section of the dashboard.
+
+A standard payout to a bank account takes 1 to 3 business days to arrive. If a payout fails, for example because the bank account was closed or the details were mistyped, the money is returned to your SamplePay balance within 3 business days and you receive an email with the reason. Update your bank details and request the payout again.
+
+Payouts are always sent in the currency of the destination bank account. If your balance is held in a different currency, the amount is converted before the payout is sent.

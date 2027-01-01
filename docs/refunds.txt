@@ -1,0 +1,7 @@
+SamplePay Refund Policy
+
+Buyers can request a refund within 180 days of a payment if an item does not arrive or is not as described. To request a refund, open the transaction in your activity page and select Request a refund. The seller has 5 business days to respond. If the seller approves the request, the money is returned to the original payment method.
+
+Refund timing depends on how the buyer paid. Refunds to a SamplePay balance are usually instant. Refunds to a debit or credit card normally take 3 to 5 business days to appear. Refunds to a bank account can take up to 10 business days.
+
+Sellers can issue a full or partial refund at any time from the same transaction page. A seller refund does not return the processing fee that was charged on the original sale, unless the refund is issued within 24 hours of the payment.

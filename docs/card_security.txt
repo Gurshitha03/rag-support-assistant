@@ -1,0 +1,9 @@
+Card Security and Virtual Cards
+
+SamplePay members can create virtual cards for online shopping. A virtual card has its own number, expiry date, and security code, so your real card number is never shared with the merchant. You can create a single-use virtual card that works for one purchase only, or a merchant-locked card that works only with one store. Virtual cards can be deleted at any time from the Cards page.
+
+If you lose your physical SamplePay card, lock it immediately in the app by opening the Cards page and selecting Lock card. A locked card declines all new payments but can be unlocked later if you find it. If the card is stolen, report it as lost so that it is permanently cancelled. A replacement card is sent to your registered address and usually arrives in 5 to 7 business days. Express delivery is available for a fee.
+
+For extra protection, online card payments may require an additional check with a one-time code sent to your phone. This is called 3D Secure. It is triggered for larger amounts, for new merchants, or when the payment looks different from your normal activity.
+
+You can set spending limits for each card, including a daily limit and a per-transaction limit. You can also switch off online payments, international payments, or cash withdrawals separately. Changes take effect immediately.

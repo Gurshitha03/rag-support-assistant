@@ -1,0 +1,11 @@
+Using the SamplePay Mobile App
+
+The SamplePay mobile app lets you send money, check your balance, and manage your cards from your phone. To sign in quickly, you can turn on biometric login with fingerprint or face recognition in the app settings. If biometrics fail several times, the app asks for your password instead.
+
+The app supports payments by scanning a QR code. When you scan a merchant's code, the amount and merchant name appear on screen before you confirm. QR payments have a limit of 500 dollars per transaction. For larger amounts, use a normal payment link or a bank transfer.
+
+Push notifications tell you when money arrives, when a payment is sent, and when a security alert occurs. If you do not receive notifications, check that they are allowed in your phone settings and that battery saving mode is not blocking the app.
+
+The app requires an internet connection. There is no offline payment mode, so a payment is not completed unless your phone is online at the moment you confirm it. For security, the app signs you out automatically after 10 minutes of inactivity.
+
+Keep the app updated. Older versions may stop working when they are more than 6 months behind the current release, because they might not include the latest security fixes.

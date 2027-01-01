@@ -1,0 +1,7 @@
+International Transfers
+
+You can send money to people in more than 150 countries using SamplePay. When you send money in a different currency, the recipient receives the amount converted at the exchange rate shown before you confirm. A currency conversion fee of 3 percent is added on top of the market exchange rate.
+
+Transfers to a SamplePay balance are usually instant. Transfers withdrawn to a bank account in another country can take 2 to 5 business days. The first transfer to a new country may be reviewed for security and can take longer.
+
+There is a limit of 5000 dollars per transfer for accounts that have not completed identity verification. To raise the limit, upload a government ID and proof of address in the account verification section.

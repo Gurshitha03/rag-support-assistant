@@ -1,0 +1,6 @@
+venv/
+__pycache__/
+index.faiss
+chunks.pkl
+.env
+add_more.py

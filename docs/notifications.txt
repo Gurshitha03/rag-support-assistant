@@ -1,0 +1,11 @@
+Notifications and Alerts
+
+SamplePay can notify you by email, push notification in the mobile app, and text message. You decide which events trigger a notification and which channels are used, in Settings under Notifications. For example, you can receive emails for monthly statements and push notifications for every incoming payment.
+
+Security alerts are special. These alerts are sent when someone logs in from a new device, when your password or email is changed, or when a large payment is sent. Security alerts cannot be switched off, because they are the fastest way to notice that someone else may be using your account. If you see an alert for activity that was not you, follow the link in the message to secure your account straight away.
+
+Text messages may be charged by your mobile operator. If you prefer not to receive them, you can switch to push notifications or emails. Text messages are also used for one-time verification codes, and those cannot be disabled while two-step verification is on.
+
+You can set quiet hours, for example from 10 PM to 7 AM, during which non-urgent push notifications are delayed until the morning. Security alerts ignore quiet hours and are always delivered immediately.
+
+To make sure our emails reach your inbox, add the SamplePay sender address to your contacts and check your spam folder if you do not see a message you expected.
